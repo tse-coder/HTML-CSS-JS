@@ -30,13 +30,13 @@ Below are screenshots of various projects made with plain html css and javascrip
 [![Clock](all/pics/clock.png)](clock/index.html)
 
 ### Clock 2
-[![Clock 2](all/pics/clock2.png)](clock 2/index.html)
+[![Clock 2](all/pics/clock2.png)](clock%202/index.html)
 
 ### Form 1
-[![Form 1](all/pics/form1.png)](sign in form/index.html)
+[![Form 1](all/pics/form1.png)](sign%20in%20form/index.html)
 
 ### Form 2
-[![Form 2](all/pics/form2.png)](sign in form 2/index.html)
+[![Form 2](all/pics/form2.png)](sign%20in%20form%202/index.html)
 
 ### Quiz
 [![Quiz](all/pics/quiz.png)](simple quiz/index.html)
@@ -45,7 +45,7 @@ Below are screenshots of various projects made with plain html css and javascrip
 [![Stopwatch](all/pics/stopwatch.png)](stopwatch/index.html)
 
 ### Text to Speech
-[![Text to Speech](all/pics/texttospeech.png)](text to speech/index.html)
+[![Text to Speech](all/pics/texttospeech.png)](text%20to%20speech/index.html)
 
 ### Ox Game
 ![Ox Game](all/pics/ox.png)
