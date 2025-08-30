@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+    background:#081b29;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.box{
+    width: 750px;
+    height: 450px;
+    background-color: transparent;
+    border: solid 5px #0ef;
+    overflow: hidden;
+    box-shadow: 5px 5px 20px #0ef
+                ,-5px -5px 20px #0ef;
+    position: relative;
+    color: #fff;
+}
+.back{
+    background: linear-gradient(1335deg,#0ef,#081b29);
+    width: 1000px;
+    height: 500px;
+    position: relative;
+    top: -300px;
+    left: -150px;
+    border: solid 5px #0ef;
+    transform: rotate(-45deg);
+    transform-origin:bottom center;
+    z-index: -1;
+    transition: 2s ease-out;
+}
+#login form{
+    position: absolute;
+    left: -100%;
+    top: 0;
+    width: 350px;
+    padding: 70px 50px;
+    transition: left 2s ease-out;
+}
+#signup form{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 350px;
+    padding: 70px 50px;
+    transition: right 2s ease-out ;
+}
+#signup form h1{
+    text-align: center;
+}
+input{
+    height: 50px;
+    width: 250px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: solid 4px #fff;
+    color: #fff;
+    font-size: 20px;
+}
+
+input:focus{
+    border-bottom: solid 4px #0ef;
+    transition: 0.5s;
+}
+
+.input{
+    position: relative;
+    height: 30px;
+    margin-top: 30px;
+
+}
+.input input{
+    position: absolute;
+}
+.input .placeholder{
+    position: absolute;
+    top: 10px;
+    font-size: 20px;
+    opacity: 0.3;
+    transition: 0.5s;
+    z-index: -1;
+}
+.input .placeholder.active{
+    top: -10px;
+    opacity: 1;
+    font-size: 17px;
+    transition: 0.5s;
+    color:#0ef;
+}
+
+button{
+    margin: 30px auto 20px;
+    height: 50px;
+    display: block;
+    width: 220px;
+    font-size: 20px;
+    color: #fff;
+    background: linear-gradient(#0ef,#081b29);
+    border: solid 3px #0ef;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 2s;
+}
+button:hover{
+    background: linear-gradient(#081b29, #0ef);
+    transition: all 1s;
+}
+form p span{
+    color: #0ef;
+    cursor: pointer;
+    font-weight: 900;
+}
+.message{
+    position: absolute;
+    right: -100%;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    margin: 70px 30px;
+    transition: right 2s;
+}
+.message h1{
+    font-size: 35px;
+    text-align: right;
+}
+.message p{
+    font-size: 20px;
+    text-align: right;
+}
+#signup .message{
+    left: 0;
+    transition: left 2s  ;
+}
+#signup .message p,#signup .message h1{
+    text-align: left;
+}
+
+

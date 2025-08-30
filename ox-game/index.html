@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>o-x game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="unstarted">
+        <h1>-- -- -- THE O-X GAME -- -- --</h1>
+        <div class="message">click "start game" button to start the game</div>
+        <button class="start btn">start game</button>
+    </div>
+    <div class="started">
+        <p class="turn">O's turn</p>
+        <div class="playbox">
+            <input class="box 1" type="button" onclick="changeTurn(0),checker(),drawCheck()">
+            <input class="box 2" type="button" onclick="changeTurn(1),checker(),drawCheck()">
+            <input class="box 3" type="button" onclick="changeTurn(2),checker(),drawCheck()">
+            <input class="box 4" type="button" onclick="changeTurn(3),checker(),drawCheck()">
+            <input class="box 5" type="button" onclick="changeTurn(4),checker(),drawCheck()">
+            <input class="box 6" type="button" onclick="changeTurn(5),checker(),drawCheck()">
+            <input class="box 7" type="button" onclick="changeTurn(6),checker(),drawCheck()">
+            <input class="box 8" type="button" onclick="changeTurn(7),checker(),drawCheck()">
+            <input class="box 9" type="button" onclick="changeTurn(8),checker(),drawCheck()">
+        </div>
+        <button class="end btn">Exit game</button>
+    </div>
+    <div class="winner">
+        <p>looks like the winner is</p>
+        <h1 id="wins"></h1>
+        <button class="back btn">back to start</button>
+    </div>
+    <div class="draw">
+        <h1>-- -- -- DRAW!! -- -- --</h1>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

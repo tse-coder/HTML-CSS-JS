@@ -1,0 +1,228 @@
+*{
+    font-family:Verdana, Geneva, Tahoma, sans-serif, serif;
+}
+body{
+    margin:0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(#fff6,#0009), url("images/image.jpg");
+    background-size: cover;
+    overflow: hidden;
+}
+.header {
+    position: absolute;
+    top:0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 80px;
+    background:linear-gradient(#fe95, #0004);
+    width: 95vw;
+    border-bottom: solid 1px #0004;
+}
+.header h3{
+    padding: 0 20px;
+    cursor: pointer;
+    font-family: Impact, sans-serif;
+}
+.header h3:hover{
+    transform: scale(.9);
+}
+#nav {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    width: 40%;
+}
+#nav img{
+    display: none;
+}
+#nav li a{
+    background-color: #0003;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 900;
+}
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 400px;
+    height: 60vh;
+    flex-direction: column;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.boxcontainer{
+    position: relative;
+}
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 55vh;
+    width: 100%;
+    background-color:#fe9;
+    position: absolute;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+.login{
+    left: 0;
+    transition: 0.5s;
+}
+.signup {
+    left: -100%;
+    transition: 0.5s;
+}
+.btns{
+    display: flex;
+    /* background-color: #fff7; */
+    border-radius: 20px 20px 0 0;
+    position: relative;
+    backdrop-filter: blur(10px);
+}
+.container .btns .btn{
+    width: 50%;
+    height: 40px;
+    font-size: 120%;
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.container .activated{
+    border-radius: 20px 20px 0 0;
+    background-color:#fe9;
+    transition: 0.5s;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50%;
+    height: 40px;
+    z-index: -1;
+}
+.box > button{
+    height: 40px;
+    width: 70%;
+    font-size: 120%;
+    background-color: #ffe740;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.box > button:active{
+    transform: scale(0.7);  
+}
+.info{
+    width:70%;
+}
+.info .fill{
+    background-color: #fff;
+    margin: 10px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.info .fill img,.signup .names img{
+    width: 25px;
+    height: 25px;
+}
+.info .fill img.eye{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+input:active,input {
+    border: none;
+    background: transparent;
+    outline: none;
+    color: #fff7;
+}
+.signup .fill{
+    height: 25px;
+}
+.signup .names{
+    background-color: transparent;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+    height: 40px;
+    width: 100%;
+    background-color: transparent;
+}
+.signup .names .name{
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    height: 40px;
+    overflow: hidden;
+}
+.login button{
+    margin-top: 30px;
+}
+
+@media(max-width:700px){
+    .header{
+        justify-content: space-between;
+    }
+    #nav{
+        display:flex;
+        gap: 50px;
+        flex-direction: column;
+        position: absolute;
+        height: 100vh;
+        right: -39%;
+        top: 100%;
+        width: 40%;
+        background-color: #5675;
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        justify-content: start;
+        font-size: 20px;
+        padding-top: 50px;
+        border-left: solid 2px #000;
+        transition: 0.5s;
+    }
+    #nav:hover{
+        right: 0;
+    }
+    #nav img{
+        display: flex;
+        position: absolute;
+        top: 30%;
+        left: 0;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+        background-color: #345;
+        border-radius: 50%;
+        height: 60px;
+        border-left: solid 3px;
+    }
+    button {
+        font-size: 70%;
+    }
+}
+#nav li a.active{
+    border-bottom: solid 2px;
+    color:#0009;
+}
+#nav li a:hover{
+    border-bottom: solid 2px;
+    color:#0008;
+}

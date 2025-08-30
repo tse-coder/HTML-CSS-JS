@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>sign in page</title>
+</head>
+<body>
+    <div class="header">
+        <h3>T market</h3>
+        <ol id="nav" >
+            <img src="images/openNav.png" alt="">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Contact us</a></li>
+        </ol>
+    </div>
+    <div class="container">
+        <div class="btns">
+            <div class="activated"></div>
+            <button class="btn" id="login">Login</button>
+            <button class="btn" id="signup">Signup</button>
+        </div>
+        <div class="boxcontainer">
+        <div class="login box">
+            <div class="info">
+                <div class="fill">
+                    <img src="images/person.png" >
+                    <input type="text" placeholder="enter your email" spellcheck="false">
+                </div>
+                <div class="fill">
+                    <img src="images/key.png" alt="">
+                    <input class="password" type="password" id="password" placeholder="enter your passcode">
+                    <img class="eye" src="images/closed.png" onclick="change(0)">
+                </div>
+            </div>
+            <button>log in</button>
+        </div>
+        <div class="signup box">
+            <div class="info">
+                <div class="names">
+                    <div class="name">
+                        <img src="images/person.png">
+                        <input type="text" placeholder="first name" spellcheck="false">
+                    </div>
+                    <div class="name">
+                        <img src="images/person.png">
+                        <input type="text" placeholder="second name" spellcheck="false">
+                    </div>
+                </div>
+                <div class="fill">
+                    <img src="images/person.png" alt="">
+                    <input type="text" id="email" placeholder="enter your email" spellcheck="false">
+                </div>
+                <div class="fill">
+                    <img src="images/key.png" alt="">
+                    <input class="password" type="password" placeholder="enter your passcode">
+                    <img class="eye" src="images/closed.png"  onclick="change(1)">
+                </div>
+                <div class="fill">
+                    <img src="images/key.png" alt="">
+                    <input class="password" type="password" placeholder="confirm passcode">
+                    <img class="eye" src="images/closed.png" onclick="change(2)">
+                </div>
+            </div>
+            <button>sign up</button>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- completed in 21/11/2024 G.C (12/03/2017) -->

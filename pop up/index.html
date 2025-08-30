@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>submit popup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="submit">
+        <button type="submit" class="btn" onclick="openPopup()">submit</button>
+    </div>
+    <div class="popup" id="popup">
+        <img src="icon.png">
+        <h1>Thank you</h1>
+        <p>your info have been successfully <br>submitted</p>
+        <button onclick="closePopup()">ok</button>
+    </div>
+
+</body>
+<script>
+    const popup = document.getElementById("popup");
+
+    function openPopup(){
+        popup.classList.add("active");
+        
+    }
+    function closePopup(){
+        popup.classList.remove("active");
+    }
+    
+</script>
+</html>

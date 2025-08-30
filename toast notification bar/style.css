@@ -1,0 +1,71 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', verdana;
+}
+body{
+    background-color: bisque;
+}
+.btns button{
+    margin: 40px 20px;
+    padding-block: 20px;
+    background-color:rgba(255, 196, 0, 0.233);
+    color: #222;
+    font-size: 1.5rem;
+    font-weight: 500;
+    width: 150px;
+    border-radius: 7px;
+    box-shadow: 0 3px 10px rgb(187, 107, 10);
+}
+#toastbox{
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    align-items: flex-end;
+    width: 300px;
+    flex-direction: column;
+}
+.toast{
+    width: 100%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 20px 5px;
+    border-radius: 4px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.233);
+    position: relative;
+}
+.toast.error{
+    color: red;
+}
+.toast.success{
+    color: green;
+}
+.toast.invalid{
+    color: orange;
+}
+
+.toast::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    width: 100%;
+    background: orange;
+    animation: anim 2s linear forwards;
+}
+@keyframes anim{
+    100%{
+        width: 0;
+    }
+}
+.toast.error::after{
+    background: red;
+}
+.toast.success::after{
+    background: green;
+}

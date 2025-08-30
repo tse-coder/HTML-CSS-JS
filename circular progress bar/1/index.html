@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>circular progress bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="outer">
+        <div class="inner"></div>
+        <p class="per"></p>
+    </div>
+    <script>
+        let per = 0;
+        let inter;
+        function increase(){
+            per += 3;
+            document.querySelector('.per').innerHTML = per+' %';
+            if(per >= 99)clearInterval(inter);
+        }
+        inter = setInterval(increase,50)
+    </script>
+</body>
+</html>

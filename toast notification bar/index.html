@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toast notification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="btns">
+        <button onclick="showToast(successMsg)">Success</button>
+        <button onclick="showToast(errorMsg)">Error</button>
+        <button onclick="showToast(invalidMsg)">Invalid</button>
+    </div>
+    <div id="toastbox"></div>
+
+    <script>
+        const toastBox = document.getElementById("toastbox");
+        let errorMsg = "Error! something went wrong.";
+        let successMsg = "Information submited successfully!";
+        let invalidMsg = "Invalid input, please try again.";
+
+        function showToast(msg){
+            toast = document.createElement('div');
+            toast.classList.add("toast");
+            toast.innerHTML = msg;
+            toastBox.appendChild(toast);
+            if(msg === errorMsg){
+                toast.classList.add("error");
+            }else if(msg === successMsg){
+                toast.classList.add("success");
+            }else if(msg === invalidMsg){
+                toast.classList.add("invalid");
+            }
+
+            setTimeout(()=>{
+                document.querySelector('.toast').remove();
+            },2000);
+        }
+        
+    </script>
+</body>
+</html>

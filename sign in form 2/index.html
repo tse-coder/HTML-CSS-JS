@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Signin form</title>
+</head>
+<body>
+    <div class="box">
+        <div class="back"></div>
+        <div id="login">
+            <form id="login-form">
+                <h1>Login</h1>
+                <div class="input"></h6><input type="text"><p class="placeholder">Email or username</p></div>
+                <div class="input"><input type="password" ><p class="placeholder">password</p></div>
+                <button id="login-btn">Login</button>
+                <p>Don't have an account? <span id="SU" onclick="goToSignup()">signup</span></p>
+            </form>
+            <div class="message" id="login-message">
+                <h1>WELCOME BACK!</h1>
+                <p>Hello, my name is Tsegaye. I am a web developer.</p>
+            </div>
+        </div>
+        <div id="signup">
+            <form id="signup-form">
+                <h1>Signup</h1>
+                <div class="input"></h6><input type="text"><p class="placeholder">Email</p></div>
+                <div class="input"></h6><input type="email"><p class="placeholder">password</p></div>
+                <div class="input"></h6><input type="password"><p class="placeholder">comfirm password</p></div>
+                <button id="sigup-btn">Signup</button>
+                <p>Already have an account? <span onclick="goToLogin()">Login</span></p>
+            </form>
+            <div class="message" id="signup-message">
+                <h1>WELCOME BACK!</h1>
+                <p>Hello, my name is Tsegaye. I am a web developer.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

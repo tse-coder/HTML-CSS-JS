@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace,sans-serif;
+}
+
+body {
+    background: rgb(225,225,200);
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calculator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(102, 102, 102);
+    border-radius: 10px;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: -8px -8px 15px rgb(225, 225, 225),
+    5px 5px 15px rgb(0, 0, 0);
+}
+.calculator form input {
+    width: 64px;
+    height: 64px;
+    background: transparent;
+    border-radius: 10px;
+    border: none;
+    box-shadow:  -8px -8px 15px rgba(225, 225, 225, 0.3),
+    5px 5px 15px rgba(0, 0, 0, 0.6);
+    margin: 10px;
+    color: #fff;
+    font-size: 20px;
+}
+.calculator form input:hover {
+    box-shadow:  -5px -5px 15px rgba(225, 225, 225, 0.3),
+    4px 3px 15px rgba(0, 0, 0, 0.6);
+}
+.calculator form input:active {
+    box-shadow:  -3px -3px 15px rgba(225, 225, 225, 0.3),
+    2px 2px 15px rgba(0, 0, 0, 0.6);
+}
+.calculator form .equal{
+    width: 150px;
+}
+.calculator form .display {
+    display: flex;
+}
+.calculator form .operator{
+    color: rgba(128, 255, 0, 0.603);
+}
+.calculator .display input {
+    box-shadow: none;
+    display: flex;
+    flex: 1;
+    text-align: right;
+    font-size: 30px;
+}
+.calculator form .display input:active {
+    outline: none;
+    border:none;
+    box-shadow: none;
+}

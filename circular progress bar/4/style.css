@@ -1,0 +1,30 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+    background: linear-gradient(135deg,rgb(250, 82, 31),rgb(36, 31, 31));
+}
+.container{
+    width: 200px;
+    position: relative;
+}
+.dots{
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    background: var(--clr);
+    border-radius: 50%;
+    left: calc((200px/5*var(--i)));
+    box-shadow: 2px 5px 5px #000;
+    transition: top 0.2s;
+}
+h1{
+    position: relative;
+    top: -40px;
+    font-family: cursive;
+    font-size: 50px;
+    color: #222;
+}

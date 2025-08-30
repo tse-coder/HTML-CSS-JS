@@ -1,0 +1,61 @@
+body{
+    display: grid;
+    place-items: center;
+    background: #ddd;
+    height: 100vh;
+}
+#loader{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    animation: load 1s linear infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: #ccc;
+}
+.inner{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    background: #ddd;
+    z-index: 100;
+}
+.black{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    bottom: 0;
+    right: 0;
+    background: #111;
+    animation: length 2s linear 1s infinite;
+}
+
+#loader2{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background: conic-gradient(#333,#888,#fff);
+    animation: load 2s linear infinite reverse;
+    display: grid;
+    place-items: center;
+}
+ .cover{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    background: #ddd;
+    z-index: 100;
+}
+@keyframes load {
+    100%{
+        rotate: 360deg;
+    }
+}
+@keyframes length {
+    0%{height: 50%;}
+    50%{height: 100%;}
+    100%{height: 50%;}
+}

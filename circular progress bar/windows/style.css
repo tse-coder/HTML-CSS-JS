@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#window{
+    display: grid;
+    width: 100px;
+    height: 120px;
+    gap: 4px;
+    grid-template-columns: 40px 50px;
+    grid-template-rows: 1fr 1fr;
+    position: relative;
+    top: -130px;
+}
+#window > div{
+    background: #05f; 
+}
+
+#window::before{
+    content: "";
+    width: 200px;
+    height: 40px;
+    background: none;
+    position: absolute;
+    top: -15px;
+    right: 0px;
+    background: #333;
+    transform: rotate(-10deg);
+}
+#window::after{
+    content: "";
+    width: 200px;
+    height: 40px;
+    background: none;
+    position: absolute;
+    bottom: -15px;
+    right: 0px;
+    background: #333;
+    transform: rotate(10deg);
+}
+.circles{
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    bottom: 100px;
+    animation: rot 1s linear infinite;
+    /* background: #300; */
+}
+@keyframes rot {
+    0%{ 
+        transform: rotate(0deg);
+    }20%{
+        transform: rotate(40deg);
+    }40%{
+        transform: rotate(100deg);
+    }60%{
+        transform: rotate(200deg);
+    }80%{
+        transform: rotate(300deg);
+    }100%{
+        transform: rotate(360deg);
+    }
+}
+.circle{
+    height: 5px;
+    width: 5px;
+    border-radius: 50%;
+    background: #ddd;
+    position: absolute;
+    top:var(--y);
+    left: var(--x);
+    transform: translate(-50%,-50%);
+}
